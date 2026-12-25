@@ -1,0 +1,126 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background-color: #2563eb;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #333;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filters {
+    margin-bottom: 20px;
+}
+
+ul {
+    padding: 0;
+}
+
+li {
+    list-style: none;
+    background-color: #f9fafb;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.low {
+    background-color: #dcfce7;
+    color: green;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.medium {
+    background-color: #fef3c7;
+    color: orange;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.high {
+    background-color: #fee2e2;
+    color: red;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.completed span {
+    text-decoration: line-through;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input, select, form button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

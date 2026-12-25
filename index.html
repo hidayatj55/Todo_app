@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Daily Tasks</title>
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Manage your daily tasks easily</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Add New Task</h2>
+
+            <form>
+
+                <input type="text" placeholder="Enter Task Title">
+
+                <input type="date">
+
+                <select>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="button">Add Task</button>
+
+            </form>
+        </section>
+
+        <section>
+
+            <h2>My Tasks</h2>
+
+            <div class="filters">
+                <button>All</button>
+                <button>Active</button>
+                <button>Completed</button>
+            </div>
+            <ul>
+                <li>
+                <input type="checkbox">
+                    <span>Learn HTML</span>
+                    <span class="low">Low</span>
+                    <span>26-12-2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Practice CSS</span>
+                    <span class="medium">Medium</span>
+                    <span>27-12-2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Learn JavaScript</span>
+                    <span class="high">High</span>
+                    <span>28-12-2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li class="completed">
+                    <input type="checkbox" checked>
+                    <span>Complete HTML</span>
+                    <span class="low">Low</span>
+                    <span>29-12-2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Practice GitHub</span>
+                    <span class="high">High</span>
+                    <span>30-12-2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>My Daily Tasks - 2026</p>
+    </footer>
+
+</body>
+</html>
